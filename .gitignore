@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Datasets
+data/
+datasets/
+
+# IDE
+.vscode/
+
+# Temporary files
+*.tmp
