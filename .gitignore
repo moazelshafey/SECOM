@@ -16,10 +16,6 @@ venv/
 *.pth
 *.ckpt
 
-# Datasets
-data/
-datasets/
-
 # IDE
 .vscode/
 
