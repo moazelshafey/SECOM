@@ -30,7 +30,7 @@ The same encoder is used for queries and references. The network produces an eig
 The class-balanced margin loss is defined as:
 
 $$
-\mathcal{L}=\frac{1}{2}\left[\mathop{\text{mean}(s_{pass}^2)+\operatorname{mean}(\max(0,m-s_{fail})^2)\right]
+\mathcal{L}=\frac{1}{2}\left[\mathop{\text{mean}(s_{pass}^2)+[\mathop{\text{mean}(\max(0,m-s_{fail})^2)\right]
 $$
 
 Here, $s$ is the anomaly score and $m=1.0$ is the margin. Passing samples are encouraged to remain close to their references, while failing samples are penalized when their scores fall below the margin. Reference embeddings are recomputed at every optimizer update.
