@@ -21,7 +21,7 @@ A PyTorch implementation of supervised metric learning for semiconductor manufac
 | Linear | 8 |
 | Tanh | 8 |
 
-The residual block contains two linear projections from 32 to 64 dimensions, each followed by a GLU that reduces the representation to 32 dimensions. Dropout is applied between the two gated transformations, and the original input is added to the block output.
+The residual block contains two linear projections from 32 to 64 dimensions, each followed by a GLU that reduces the representation to 32 dimensions. The original input is added to the block output.
 
 The same encoder is used for queries and references. The network produces an eight-dimensional embedding rather than a direct classification probability.
 
