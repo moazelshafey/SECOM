@@ -58,6 +58,14 @@ Reported metrics include balanced error rate (BER), ROC AUC, and the pooled out-
 | Random seed (data splitting) | 42 |
 | Device | CPU |
 
+The default configuration metrics are:
+
+| Metric | BER | AUC | TN | TP | FN | TP |
+| --- | --- | --- | --- | --- | --- | ---: |
+| Value | 0.294 | 0.740 | 1164 | 299 | 40 | 64 |
+
+All metrics are for out of fold predictions.
+
 ## Installation and usage
 
 Core dependencies:
