@@ -60,7 +60,7 @@ Reported metrics include balanced error rate (BER), ROC AUC, and the pooled out-
 
 The default configuration metrics are:
 
-| Metric | BER | AUC | TN | TP | FN | TP |
+| Metric | BER | AUC | TP | FN | FP | TN |
 | --- | --- | --- | --- | --- | --- | ---: |
 | Value | 0.294 | 0.740 | 1164 | 299 | 40 | 64 |
 
