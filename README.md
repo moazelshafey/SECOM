@@ -64,6 +64,7 @@ The default configuration metrics are:
 | --- | --- | --- | --- | --- | --- | ---: |
 | Value | 0.294 | 0.740 | 1164 | 299 | 40 | 64 |
 
+The proposed Siamese Residual GLU network, using 20 QR-JMI-selected features, achieved a balanced error rate of 29.4% ± 7.16% under stratified 10-fold cross-validation, with a pooled ROC AUC of 0.7398.
 All metrics are for out of fold predictions.
 
 ## Installation and usage
