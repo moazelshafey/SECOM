@@ -60,7 +60,6 @@ Reported metrics include balanced error rate (BER), ROC AUC, and the pooled out-
 
 ## Installation and usage
 
-```
 Core dependencies:
 
 ```bash
